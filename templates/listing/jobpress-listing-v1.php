@@ -15,7 +15,7 @@
  * @var int      $total_jobs     Number of jobs matching the listing.
  * @var string   $search_form    Search form HTML (already escaped), or '' when the search bar is off.
  *
- * @version 2.2.1
+ * @version 2.2.2
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -75,7 +75,7 @@ if($total_jobs < 10){
         }
 
         //job meta
-        $job_location = get_post_meta(get_the_ID(), 'jobpress_location', true);
+        $job_location = jobpress_get_listed_job_meta( 'jobpress_location' );
 
         // "Category – Type – Location", leaving out hidden or empty parts. A literal en dash,
         // as WordPress would turn " - " into one in block output but not in shortcode output.

@@ -6,7 +6,7 @@
  *
  * Which fields show, and the button text, follow the Listing Defaults settings.
  *
- * @version 2.2.1
+ * @version 2.2.2
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -19,9 +19,9 @@ if ( $job_type && ! is_wp_error( $job_type ) ){
 }
 
 //job meta
-$job_vacancy = get_post_meta(get_the_ID(), 'jobpress_vacancy', true);
-$job_apply_deadline = get_post_meta(get_the_ID(), 'jobpress_apply_deadline', true);
-$jobpress_experience = get_post_meta( get_the_ID(), 'jobpress_experience', true );
+$job_vacancy = jobpress_get_listed_job_meta( 'jobpress_vacancy' );
+$job_apply_deadline = jobpress_get_listed_job_meta( 'jobpress_apply_deadline' );
+$jobpress_experience = jobpress_get_listed_job_meta( 'jobpress_experience' );
 
 $show_type       = jobpress_get_listing_setting( 'show_type' );
 $show_vacancy    = jobpress_get_listing_setting( 'show_vacancy' );
