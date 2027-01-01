@@ -3,9 +3,9 @@ Contributors: aminurislam01
 Donate link: https://www.buymeacoffee.com/aiarnob
 Tags: jobpress, job board, careers, job listing, job manager, job portal, job openings, jobs
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -176,6 +176,13 @@ Example:
 ```
 
 == Changelog ==
+
+= v2.2.1 (Jan 2, 2027)  =
+* Security release. Updating is recommended for all sites.
+* **fix:** Password-protected jobs show their details, on the job page and in listings, only after the password is entered.
+* Tested up to WordPress 7.2.
+* **Upgrade notes:**
+* The single job, job card and listing templates changed. If your theme has its own copies in its `jobpress` folder, update them from the plugin's `templates` folder to get this fix. An admin notice lists the outdated ones.
 
 = v2.2.0 (Oct 9, 2026)  =
 * **feat:** JobPress Jobs block for the block editor (WordPress 6.3+), with a live preview: choose the design, header, job card details, search bar, "View all jobs" link and which jobs to list. Settings left on "Default" follow the global settings, and each Default option shows the value it uses.
