@@ -1,43 +1,43 @@
-# Copyright (C) 2026 Aminur Islam Arnob
+# Copyright (C) 2027 Aminur Islam Arnob
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: JobPress 2.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jobpress\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-10T10:19:39+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2027-01-01T17:17:26+00:00\n"
+"Project-Id-Version: JobPress 2.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jobpress\n"
 "X-Domain: jobpress\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: jobpress.php
+#: jobpress.php:3
 #: inc/Base/CustomPostType.php:27
 #: inc/Base/ElementorInit.php:33
 msgid "JobPress"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: jobpress.php
+#: jobpress.php:4
 msgid "https://wordpress.org/plugins/jobpress/"
 msgstr ""
 
 #. Description of the plugin
-#: jobpress.php
+#: jobpress.php:5
 msgid "JobPress is the ultimate WordPress job board plugin for a company. It is designed & developed to build your company own job board and career page by few clicks."
 msgstr ""
 
 #. Author of the plugin
-#: jobpress.php
+#: jobpress.php:7
 msgid "Aminur Islam Arnob"
 msgstr ""
 
 #. Author URI of the plugin
-#: jobpress.php
+#: jobpress.php:8
 msgid "https://aiarnob.com/"
 msgstr ""
 
@@ -183,7 +183,7 @@ msgstr ""
 
 #: inc/Base/CustomPostType.php:107
 #: inc/Base/CustomPostType.php:108
-#: templates/single-jobpress.php:119
+#: templates/single-jobpress.php:124
 msgid "Job Type"
 msgstr ""
 
@@ -255,7 +255,7 @@ msgstr ""
 #: assets/blocks/jobs/index.js:6
 #: src/blocks/jobs/controls.js:63
 #: src/blocks/jobs/edit.js:65
-#, php-format,js-format
+#, js-format,php-format
 msgid "Default (%s)"
 msgstr ""
 
@@ -358,7 +358,7 @@ msgid "Job type"
 msgstr ""
 
 #: inc/Base/ElementorWidgets.php:330
-#: templates/single-jobpress.php:107
+#: templates/single-jobpress.php:112
 #: assets/blocks/jobs/index.js:6
 #: src/blocks/jobs/edit.js:74
 msgid "Location"
@@ -370,7 +370,7 @@ msgstr ""
 #: templates/listing/jobpress-listing-v2.php:95
 #: templates/listing/jobpress-listing-v3.php:116
 #: templates/listing/jobpress-listing-v4.php:111
-#: templates/single-jobpress.php:145
+#: templates/single-jobpress.php:150
 #: assets/blocks/jobs/index.js:6
 #: src/blocks/jobs/edit.js:75
 msgid "Experience"
@@ -706,22 +706,22 @@ msgid "Job Vacancy"
 msgstr ""
 
 #: inc/Base/JobsMetaBox.php:41
-#: templates/single-jobpress.php:171
+#: templates/single-jobpress.php:176
 msgid "Working Hours"
 msgstr ""
 
 #: inc/Base/JobsMetaBox.php:45
-#: templates/single-jobpress.php:158
+#: templates/single-jobpress.php:163
 msgid "Working Days"
 msgstr ""
 
 #: inc/Base/JobsMetaBox.php:51
-#: templates/single-jobpress.php:183
+#: templates/single-jobpress.php:188
 msgid "Salary"
 msgstr ""
 
 #: inc/Base/JobsMetaBox.php:55
-#: templates/single-jobpress.php:133
+#: templates/single-jobpress.php:138
 msgid "Application Deadline"
 msgstr ""
 
@@ -1014,17 +1014,17 @@ msgstr ""
 msgid "View all jobs"
 msgstr ""
 
-#: inc/core-functions.php:857
+#: inc/core-functions.php:870
 msgctxt "slug"
 msgid "job"
 msgstr ""
 
-#: inc/core-functions.php:858
+#: inc/core-functions.php:871
 msgctxt "slug"
 msgid "job-category"
 msgstr ""
 
-#: inc/core-functions.php:859
+#: inc/core-functions.php:872
 msgctxt "slug"
 msgid "job-tag"
 msgstr ""
@@ -1131,23 +1131,23 @@ msgstr ""
 msgid "We couldn't find any jobs matching your search criteria."
 msgstr ""
 
-#: templates/single-jobpress.php:96
+#: templates/single-jobpress.php:101
 msgid "Job Summary"
 msgstr ""
 
-#: templates/single-jobpress.php:196
+#: templates/single-jobpress.php:201
 msgid "Vacancy"
 msgstr ""
 
-#: templates/single-jobpress.php:200
+#: templates/single-jobpress.php:205
 msgid "Apply Now"
 msgstr ""
 
-#: templates/single-jobpress.php:205
+#: templates/single-jobpress.php:212
 msgid "Apply for The Position: "
 msgstr ""
 
-#: templates/single-jobpress.php:216
+#: templates/single-jobpress.php:223
 msgid "No application process added by the recruiter."
 msgstr ""
 
