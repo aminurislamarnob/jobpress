@@ -15,7 +15,7 @@
  * @var int     $total_jobs      Number of jobs matching the listing.
  * @var string  $search_form     Search form HTML (already escaped), or '' when the search bar is off.
  *
- * @version 2.2.1
+ * @version 2.2.2
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -64,9 +64,9 @@ defined( 'ABSPATH' ) || exit;
             }
 
             //job meta
-            $job_vacancy = get_post_meta(get_the_ID(), 'jobpress_vacancy', true);
-            $job_apply_deadline = get_post_meta(get_the_ID(), 'jobpress_apply_deadline', true);
-            $jobpress_experience = get_post_meta( get_the_ID(), 'jobpress_experience', true );
+            $job_vacancy = jobpress_get_listed_job_meta( 'jobpress_vacancy' );
+            $job_apply_deadline = jobpress_get_listed_job_meta( 'jobpress_apply_deadline' );
+            $jobpress_experience = jobpress_get_listed_job_meta( 'jobpress_experience' );
 
             // Fields without a value are left out.
             $show_job_type     = 'yes' === $show_type && '' !== $job_type_str;

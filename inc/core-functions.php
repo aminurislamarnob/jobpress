@@ -528,6 +528,19 @@ function jobpress_get_listing_view_all_url( $atts ) {
 }
 
 /**
+ * Get a detail of the current job for its card in a listing.
+ *
+ * Empty while the job's password has not been entered, like the job's own page.
+ * Listings leave out details without a value.
+ *
+ * @param string $key Job meta key, e.g. 'jobpress_location'.
+ * @return string
+ */
+function jobpress_get_listed_job_meta( $key ) {
+    return post_password_required() ? '' : get_post_meta( get_the_ID(), $key, true );
+}
+
+/**
  * Format a stored job date (e.g. the Y-m-d application deadline) using the site's date format.
  *
  * @param string $date Raw date value.

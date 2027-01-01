@@ -4,7 +4,7 @@
  *
  * This template can be overridden by copying it to yourtheme/jobpress/single-jobpress.php.
  *
- * @version 2.2.1
+ * @version 2.2.2
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -20,7 +20,11 @@ jobpress_get_header();
  */
 do_action( 'jobpress_before_main_content' );
 
-$jobpress_ft_image = get_the_post_thumbnail_url( get_the_ID(), 'full' );
+// Until the visitor enters a protected job's password, only its title and the
+// password form (printed by the_content()) show.
+$jobpress_password_required = post_password_required();
+
+$jobpress_ft_image = $jobpress_password_required ? '' : get_the_post_thumbnail_url( get_the_ID(), 'full' );
 
 //jobpress meta
 $jobpress_vacancy = get_post_meta( get_the_ID(), 'jobpress_vacancy', true );
@@ -84,13 +88,14 @@ if( !empty($jobpress_sidebar_position) && $jobpress_sidebar_position == 1 ){
                 </div>
                 <?php
                 // Saved maps are checked again, as older versions kept any iframe.
-                $jobpress_gmap = jobpress_sanitize_map_embed( $jobpress_gmap );
+                $jobpress_gmap = $jobpress_password_required ? '' : jobpress_sanitize_map_embed( $jobpress_gmap );
                 if ( $jobpress_gmap ) : ?>
                 <div class="jp-job-location-googlemap">
                     <?php echo wp_kses( $jobpress_gmap, jobpress_get_map_embed_allowed_html() ); ?>
                 </div>
                 <?php endif; ?>
             </div>
+            <?php if ( ! $jobpress_password_required ) : ?>
             <div class="jp-sidebar <?php echo esc_attr( $jobpress_sidebar_order_2 ); ?>">
                 <div class="jp-summary">
                     <h4 class="jp-sidebar-title"><?php esc_html_e( 'Job Summary', 'jobpress' ); ?></h4>
@@ -200,7 +205,9 @@ if( !empty($jobpress_sidebar_position) && $jobpress_sidebar_position == 1 ){
                     <a href="#job-apply" class="jp-btn jp-apply-now-sidebar-btn"><?php esc_html_e( 'Apply Now', 'jobpress' ); ?></a>
                 </div>
             </div>
+            <?php endif; ?>
         </div>
+        <?php if ( ! $jobpress_password_required ) : ?>
         <div id="job-apply" class="jp-job-apply-form">
             <h3 class="jp-form-title"><?php esc_html_e( 'Apply for The Position: ', 'jobpress' ); the_title(); ?></h3>
             <?php if(!empty($jobpress_application_collect_medium) && ($jobpress_application_collect_medium == 2) && !empty($jobpress_contact_form_7)){
@@ -216,6 +223,7 @@ if( !empty($jobpress_sidebar_position) && $jobpress_sidebar_position == 1 ){
                 echo '<p>' . esc_html__('No application process added by the recruiter.', 'jobpress') . '</p>';
             }?>
         </div>
+        <?php endif; ?>
     </div>
 <?php
 /**
